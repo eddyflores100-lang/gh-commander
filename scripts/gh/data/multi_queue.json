@@ -118,6 +118,19 @@
  },
  {
   "ats": "ashby",
+  "key": "ashby/watershed/8b122da9-901a-43ed-a277-b994fb149802",
+  "slug": "watershed",
+  "id": "8b122da9-901a-43ed-a277-b994fb149802",
+  "company": "watershed",
+  "title": "Sustainability data advisor, financial services",
+  "category": "ai",
+  "location": "London",
+  "score": 100.0,
+  "apply_url": "https://jobs.ashbyhq.com/Watershed/8b122da9-901a-43ed-a277-b994fb149802/application",
+  "harvested": "2026-11-26"
+ },
+ {
+  "ats": "ashby",
   "key": "ashby/watershed/bb7b1da5-1e38-48e8-a4d0-e3c8e32a8970",
   "slug": "watershed",
   "id": "bb7b1da5-1e38-48e8-a4d0-e3c8e32a8970",
