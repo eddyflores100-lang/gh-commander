@@ -219,5 +219,18 @@
   "score": 90.0,
   "apply_url": "https://jobs.ashbyhq.com/sardine/9d67eba9-e460-4409-9e1c-353f55d983c9/application",
   "harvested": "2026-11-15"
+ },
+ {
+  "ats": "ashby",
+  "key": "ashby/sardine/f0b10b18-91a7-4348-bbb9-0c2ef697611f",
+  "slug": "sardine",
+  "id": "f0b10b18-91a7-4348-bbb9-0c2ef697611f",
+  "company": "sardine",
+  "title": "AI Partnerships Manager",
+  "category": "ai",
+  "location": "Berkeley, California",
+  "score": 90.0,
+  "apply_url": "https://jobs.ashbyhq.com/sardine/f0b10b18-91a7-4348-bbb9-0c2ef697611f/application",
+  "harvested": "2026-12-03"
  }
 ]
