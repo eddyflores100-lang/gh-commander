@@ -79,6 +79,19 @@
  },
  {
   "ats": "ashby",
+  "key": "ashby/watershed/90548e58-8a26-48c3-b7d1-ccf333d7ded3",
+  "slug": "watershed",
+  "id": "90548e58-8a26-48c3-b7d1-ccf333d7ded3",
+  "company": "watershed",
+  "title": "Brand designer",
+  "category": "design",
+  "location": "San Francisco",
+  "score": 130.0,
+  "apply_url": "https://jobs.ashbyhq.com/Watershed/90548e58-8a26-48c3-b7d1-ccf333d7ded3/application",
+  "harvested": "2026-12-05"
+ },
+ {
+  "ats": "ashby",
   "key": "ashby/watershed/de1ae38a-6d7d-4154-b8f4-5fbb323f0419",
   "slug": "watershed",
   "id": "de1ae38a-6d7d-4154-b8f4-5fbb323f0419",
