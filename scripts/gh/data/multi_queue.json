@@ -144,6 +144,19 @@
  },
  {
   "ats": "ashby",
+  "key": "ashby/watershed/d777ab10-d789-4674-8ac6-979bdb5e2589",
+  "slug": "watershed",
+  "id": "d777ab10-d789-4674-8ac6-979bdb5e2589",
+  "company": "watershed",
+  "title": "Sustainability solutions consultant, ANZ/APAC (Sydney)",
+  "category": "ai",
+  "location": "Sydney",
+  "score": 100.0,
+  "apply_url": "https://jobs.ashbyhq.com/Watershed/d777ab10-d789-4674-8ac6-979bdb5e2589/application",
+  "harvested": "2026-12-10"
+ },
+ {
+  "ats": "ashby",
   "key": "ashby/watershed/bb7b1da5-1e38-48e8-a4d0-e3c8e32a8970",
   "slug": "watershed",
   "id": "bb7b1da5-1e38-48e8-a4d0-e3c8e32a8970",
