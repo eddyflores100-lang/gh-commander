@@ -258,5 +258,18 @@
   "score": 90.0,
   "apply_url": "https://jobs.ashbyhq.com/sardine/f0b10b18-91a7-4348-bbb9-0c2ef697611f/application",
   "harvested": "2026-12-03"
+ },
+ {
+  "ats": "ashby",
+  "key": "ashby/langchain/13c1f3e8-2fb9-4b50-8785-82aaae799af9",
+  "slug": "langchain",
+  "id": "13c1f3e8-2fb9-4b50-8785-82aaae799af9",
+  "company": "langchain",
+  "title": "Product Marketing, Agent Runtime and Infrastructure",
+  "category": "ai",
+  "location": "San Francisco, CA",
+  "score": 90.0,
+  "apply_url": "https://jobs.ashbyhq.com/langchain/13c1f3e8-2fb9-4b50-8785-82aaae799af9/application",
+  "harvested": "2026-12-16"
  }
 ]
